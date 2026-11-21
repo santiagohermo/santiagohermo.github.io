@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: Research
-description: A list of my working papers, published papers, and work in progress.
+description: A list of my working papers and published papers.
 nav: true
 nav_order: 1
 ---

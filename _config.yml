@@ -264,7 +264,7 @@ badges: # Display different badges for your publications
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, pdf, html, ssrn, 
                            nber, voxeu, selected, group, descr, supp, note, note2,
-                           code, poster, slides, website, preview, status]
+                           code, poster, slides, website, preview, status, xthread]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 5  # leave blank to always show all authors

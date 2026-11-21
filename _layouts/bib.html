@@ -148,6 +148,9 @@
             {%- if entry.arxiv %}
                 <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">ACCESS AT ARXIV</a>
             {%- endif %}
+            {%- if entry.xthread %}
+                <a href="{{ entry.xthread }}" class="btn btn-sm z-depth-0" role="button">X thread</a>
+            {%- endif %}
 
             {%- if entry.pdf %}
                 {% if entry.pdf contains '://' -%}

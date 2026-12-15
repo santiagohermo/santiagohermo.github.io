@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New paper showing that rent-sharing elasticities are higher than commonly thought. See <a href="{{ '/assets/pdf/DividingTheRents.pdf' | relative_url }}">Dividing the Rents</a> (joint with Manudeep Bhuller).
+New paper <a href="{{ '/assets/pdf/DividingTheRents.pdf' | relative_url }}">Dividing the Rents</a> finds that rent-sharing elasticities may be two to five times the commonly cited estimate of 0.1.
